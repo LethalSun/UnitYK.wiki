@@ -1,7 +1,9 @@
 # [Home](https://github.com/LethalSun/UnitYK/wiki)
 
+---
 # [Coding Convention](https://github.com/LethalSun/UnitYK/wiki/Coding-Convention)
 
+---
 # [기획](https://github.com/LethalSun/UnitYK/wiki/%EA%B8%B0%ED%9A%8D)
 - [개요](https://github.com/LethalSun/UnitYK/wiki/%EA%B0%9C%EC%9A%94)
 - [유사 게임 분석](https://github.com/LethalSun/UnitYK/wiki/%EC%9C%A0%EC%82%AC-%EA%B2%8C%EC%9E%84-%EB%B6%84%EC%84%9D)
@@ -36,3 +38,4 @@
   * [게임 플레이 화면 구성](#------------)
   * [캐릭터 DIE](#----die)
 - [사운드 리스트](#-------)
+---
