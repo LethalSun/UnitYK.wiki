@@ -1,4 +1,4 @@
 Welcome to the UnitYK wiki!
-```cpp
+```java
 string aa;
 ```
